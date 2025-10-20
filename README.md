@@ -1,4 +1,4 @@
-# 👋 Hi, I’m [Your Name]
+# 👋 Hi, I’m Brenda
 
 💻 IT Professional | Data & AI | Sustainability Tech  
 🌍 Building digital solutions that connect data, people, and purpose  
@@ -16,4 +16,4 @@
 - 📚 Always learning — currently exploring LLM integrations & prompt engineering  
 
 ## 📫 Connect
-[LinkedIn](https://linkedin.com/in/yourusername) · [Portfolio Website](https://yourusername.github.io) · [Email](mailto:you@example.com)
+[LinkedIn](https://linkedin.com/in/brendabijen) · [Portfolio Website](https://brendabijen.github.io) · [Email](mailto:brenda@thinkdataservices.com)
