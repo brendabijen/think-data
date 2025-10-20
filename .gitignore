@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node/Frontend
+node_modules/
+
+# Data
+data/
+*.csv
+*.parquet
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
